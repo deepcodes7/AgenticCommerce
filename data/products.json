@@ -1,0 +1,26 @@
+[
+    {
+        "id": "cookie-001",
+        "name": "Classic Chocolate Chip Cookies",
+        "description": "Freshly baked cookies with premium Belgian chocolate chips. Our bestseller!",
+        "price": 12.99,
+        "currency": "CAD",
+        "category": "cookies",
+        "image_emoji": "🍪",
+        "in_stock": true,
+        "stock_quantity": 50,
+        "tags": ["bestseller", "chocolate", "classic"]
+    },
+    {
+        "id": "brownie-001",
+        "name": "Double Fudge Brownies",
+        "description": "Rich, decadent brownies with extra fudge swirls. A chocolate lover's dream!",
+        "price": 14.99,
+        "currency": "CAD",
+        "category": "brownies",
+        "image_emoji": "🍫",
+        "in_stock": true,
+        "stock_quantity": 30,
+        "tags": ["chocolate", "fudge", "rich"]
+    }
+]
